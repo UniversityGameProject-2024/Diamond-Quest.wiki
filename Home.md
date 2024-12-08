@@ -19,7 +19,7 @@
 **פלטפורמה:**  
 מכשירי אנדרואיד.
 
-![משחק Diamond-Quest](https://raw.githubusercontent.com/UniversityGameProject-2024/Diamond-Quest/refs/heads/main/wiki_images/Final.jfif)
+<img src="https://i.ibb.co/XyXmdWW/DIAMONDGAME.png" width="350" height="250">
 
 ### דוגמאות לשלבים ואתגרים במשחק
 
